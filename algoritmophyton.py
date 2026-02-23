@@ -12,3 +12,4 @@ print ("Escriba su año de nacimiento: ")
 añ = input()
 
 print(f"Hoy se inscribió a la base de datos {pn} {sn} {pa} {sa}, con {edad} años de edad, nacido(a) en {añ}")
+
